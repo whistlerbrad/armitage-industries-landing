@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Armitage Industries | General Contractor</title>
+    <meta
+      name="description"
+      content="Armitage Industries provides reliable, high-quality handy work and general contracting in Whistler, BC."
+    />
+    <meta property="og:title" content="Armitage Industries" />
+    <meta
+      property="og:description"
+      content="Your everyday handyman on speed dial in Whistler, BC."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <a class="brand" href="#top">
+          <img
+            class="logo logo--nav"
+            src="./assets/logo.png"
+            alt=""
+            width="2678"
+            height="1600"
+            decoding="async"
+          />
+          <span class="brand-text">
+            <span class="brand-line">ARMITAGE</span>
+            <span class="brand-line">INDUSTRIES</span>
+          </span>
+        </a>
+        <a
+          class="btn btn-small btn-nav-quote"
+          href="#contact"
+          aria-label="Get a Quote"
+        >
+          <span class="btn-label-full">Get a Quote</span>
+          <span class="btn-label-short" aria-hidden="true">Quote</span>
+        </a>
+      </nav>
+
+      <div class="hero-content" id="top">
+        <img
+          class="logo logo--hero"
+          src="./assets/logo.png"
+          alt="Armitage Industries"
+          width="2678"
+          height="1600"
+          decoding="async"
+          fetchpriority="high"
+        />
+        <p class="eyebrow">GENERAL CONTRACTOR</p>
+        <h1>Your Everyday Handyman on Speed Dial</h1>
+        <p class="lead">
+          Dependable, detail-driven work for homes and businesses in Whistler,
+          BC.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:+16049383977">Call 604-938-3977</a>
+          <a class="btn btn-ghost" href="mailto:armitage.industries@gmail.com"
+            >Email Us</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section card-grid">
+        <article class="card">
+          <h2>Repair & Maintenance</h2>
+          <p>
+            Fast, professional fixes for drywall, fixtures, trim, doors,
+            weatherproofing, and day-to-day upkeep.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Renovation Support</h2>
+          <p>
+            Practical, quality-focused help with kitchen and bath updates,
+            finishing work, and improvement projects.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Property Care</h2>
+          <p>
+            Routine check-ins and preventative services to keep your property
+            clean, safe, and working as it should.
+          </p>
+        </article>
+      </section>
+
+      <section class="section section-alt">
+        <div class="content-wrap">
+          <h2>Built for Trust and Reliability</h2>
+          <p>
+            Armitage Industries brings a straightforward approach: clear
+            communication, honest timelines, and high standards from start to
+            finish.
+          </p>
+          <ul class="highlights">
+            <li>Serving Whistler, BC and nearby communities</li>
+            <li>Residential and light commercial work</li>
+            <li>On-time, tidy, and professional</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <h2>Contact</h2>
+        <p class="contact-name">Christian Armitage</p>
+        <p><a href="tel:+16049383977">604-938-3977</a></p>
+        <p>
+          <a href="mailto:armitage.industries@gmail.com"
+            >armitage.industries@gmail.com</a
+          >
+        </p>
+        <p>Whistler, BC, Canada</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> Armitage Industries. All rights reserved.</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
